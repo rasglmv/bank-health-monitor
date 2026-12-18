@@ -1,0 +1,13 @@
+﻿{
+  "request": {
+    "method": "GET",
+    "url": "/accounts/actuator/health"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": { "status": "UP" },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

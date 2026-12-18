@@ -1,0 +1,13 @@
+﻿{
+  "request": {
+    "method": "GET",
+    "url": "/cards/actuator/health"
+  },
+  "response": {
+    "status": 500,
+    "jsonBody": { "status": "DOWN", "error": "Internal error" },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

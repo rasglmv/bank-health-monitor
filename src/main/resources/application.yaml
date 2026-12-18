@@ -1,0 +1,35 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/bank_monitor
+    username: bank_user
+    password: bank_pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+monitoring:
+  cron: "0/30 * * * * *"
+  connect-timeout-ms: 3000
+  read-timeout-ms: 5000
+
+security:
+  jwt:
+    secret: "change-me-super-secret-key-for-bank-health-monitor-2026-0123456789"
+    expiration-ms: 3600000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
